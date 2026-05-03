@@ -1,0 +1,14 @@
+{
+  "name": "CarMatchAI - Intelligent Car Platform",
+  "description": "An all-in-one automotive platform for the Pakistani market featuring AI-powered car matching, fuel calculators, and a local marketplace.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "AI Car Recommendations",
+    "Car Comparison Tool",
+    "Fuel Price Calculator",
+    "VIN Decoder",
+    "Marketplace with Google Maps"
+  ]
+}
